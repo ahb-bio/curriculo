@@ -462,10 +462,57 @@ body.dark-mode .publication-item {
     #about { padding-top: 0; }
 }
 
+/* Mobile Menu */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+.menu-toggle .bar {
+    width: 25px;
+    height: 3px;
+    background-color: var(--primary-color);
+    margin: 4px 0;
+    transition: 0.3s;
+}
+
 @media (max-width: 768px) {
     h2 { font-size: 1.8rem; }
+    
+    .menu-toggle {
+        display: flex;
+    }
+    
     .nav-links {
-        display: none; /* Simplificação para mobile, pode ser substituído por um menu hamburguer */
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        background-color: var(--header-bg);
+        position: absolute;
+        top: 60px; /* Below header */
+        left: 0;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        padding-bottom: 1rem;
+        z-index: 999;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    .nav-settings {
+        margin-left: 0;
+    }
+    
+    .dropdown-content {
+        position: static;
+        box-shadow: none;
+        border: none;
+        background: transparent;
+        min-width: 100%;
     }
     .about-content {
         flex-direction: column;

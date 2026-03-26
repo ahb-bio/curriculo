@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Antonio Henrique Bezerra | Pesquisador em Química Biológica e Biotecnologia</title>
-    <meta name="description" content="Portfólio de Antonio Henrique Bezerra, Doutorando e pesquisador focado em resistência bacteriana, produtos naturais e biotecnologia.">
+    <title>Antonio Henrique Bezerra | Researcher in Biological Chemistry and Biotechnology</title>
+    <meta name="description" content="Portfolio of Antonio Henrique Bezerra, PhD candidate and researcher focused on bacterial resistance, natural products, and biotechnology.">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
@@ -14,6 +14,11 @@
         <div class="container">
             <nav class="main-nav">
                 <div class="nav-logo">AHB</div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
                 <ul class="nav-links">
                     <li><a href="#about" class="active">About</a></li>
                     <li><a href="#academic-formation">Education</a></li>
@@ -22,7 +27,7 @@
                     <li><a href="#activities">Activities</a></li>
                     <li><a href="#contact">Contact</a></li>
                     <li class="nav-settings">
-                        <button id="settings-btn" aria-label="Configurações"><i class="fas fa-cog"></i></button>
+                        <button id="settings-btn" aria-label="Settings"><i class="fas fa-cog"></i></button>
                         <div id="settings-dropdown" class="dropdown-content">
                             <div class="theme-switch">
                                 <span>Theme:</span>
@@ -30,7 +35,7 @@
                             </div>
                             <div class="lang-switch">
                                 <span>Language:</span>
-                                <a href="index.html" >Português</a>
+                                <a href="index.html">Português</a>
                                 <a href="index-en.html" class="active">English</a>
                                 <a href="index-es.html">Español</a>
                                 <a href="index-fr.html">Français</a>
@@ -46,13 +51,29 @@
     <main>
         <section id="about">
             <div class="container about-content">
-                <img src="./assets/perfilcrop.png" alt="Foto de Antonio Henrique Bezerra" class="profile-pic">
+                <img src="./assets/perfilcrop.png" alt="Photo of Antonio Henrique Bezerra" class="profile-pic">
                 <div class="about-text">
                     <h1>Antonio Henrique Bezerra</h1>
-                    <p class="subtitle">PhD Candidate in Biological Chemistry | MSc in Biological Chemistry | Specialist in Biotechnology | Biologist</p>
+                    <p class="subtitle">PhD Candidate in Biological Chemistry | Master in Biological Chemistry | Specialist in Biotechnology | Biologist</p>
                     <p>
-                        Researcher dedicated to the bioprospection of natural products with biological activity, focusing on combating bacterial resistance. My research integrates the chemical characterization of bioproducts, especially from stingless bees (Meliponini), with advanced microbiological assays to evaluate the inhibition of resistance mechanisms, such as efflux pumps. I use a multidisciplinary approach combining classical microbiology techniques with computational tools, including docking and molecular dynamics <i>in silico</i>, to elucidate the interactions between natural compounds and bacterial molecular targets.
+                        Researcher dedicated to the bioprospection of natural products with biological activity, focusing on combating bacterial resistance. My research integrates the chemical characterization of bioproducts, especially from native stingless bees (<i>Meliponini</i>), with advanced microbiological assays to evaluate the inhibition of resistance mechanisms, such as efflux pumps. I use a multidisciplinary approach that combines classical microbiology techniques with cutting-edge computational tools, including <i>in silico</i> molecular docking and dynamics, to elucidate the interactions between natural compounds and bacterial molecular targets.
                     </p>
+                </div>
+            </div>
+            
+            <div class="container" style="margin-top: 3rem;">
+                <div class="formation-highlight-grid" style="grid-template-columns: 1fr;">
+                    <div class="formation-card">
+                        <p class="degree">Affiliation</p>
+                        <p class="period">2019 - Present</p>
+                        <p class="institution">Regional University of Cariri (URCA)</p>
+                        <p class="thesis-title" style="margin-bottom: 0.5rem; border-left: none; padding-left: 0; font-style: normal; font-weight: 600;">Laboratory of Bioprospection of the Semiarid and Alternative Methods - LABSEMA</p>
+                        <p style="margin-bottom: 1.5rem; font-size: 0.95rem;">Advised by Prof. Dr. Francisco Assis Bezerra da Cunha</p>
+                        <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                            <a href="https://www.instagram.com/labsema.urca/" target="_blank" class="doi-link" style="text-decoration: none;"><i class="fab fa-instagram"></i> Instagram</a>
+                            <a href="https://pnipe.mcti.gov.br/laboratory/24160" target="_blank" class="doi-link" style="text-decoration: none;"><i class="fas fa-info-circle"></i> Information</a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -63,33 +84,33 @@
                 <div class="formation-highlight-grid">
                     <div class="formation-card">
                         <p class="degree">PhD in Biological Chemistry</p>
-                        <p class="period">2025 - Cursando</p>
+                        <p class="period">2025 - In progress</p>
                         <p class="institution">Regional University of Cariri (URCA)</p>
-                        <p class="thesis-title">Tese: "AVALIAO ANTIBACTERIANA E ANTIFNGICA DOS CONSTITUINTES MAJORITÁRIOS DE EXTRATOS DE <i>Melipona rufiventris</i>, E SUAS INTERAES MOLECULARES COM PROTEÍNAS DE EFLUXO"</p>
+                        <p class="thesis-title">Thesis: "ANTIBACTERIAL AND ANTIFUNGAL EVALUATION OF MAJOR CONSTITUENTS FROM <i>Melipona rufiventris</i> EXTRACTS, AND THEIR MOLECULAR INTERACTIONS WITH EFFLUX PROTEINS"</p>
                     </div>
                     <div class="formation-card">
                         <p class="degree">Master in Biological Chemistry</p>
                         <p class="period">2023 - 2025</p>
                         <p class="institution">Regional University of Cariri (URCA)</p>
-                        <p class="thesis-title">Thesis: "CARACTERIZAO QUÍMICA DOS PRODUTOS DE <i>Melipona scutellaris</i> E AVALIAO DA SUA ATIVIDADE ANTIBACTERIANA FRENTE CEPAS MULTIRRESISTENTES..."</p>
+                        <p class="thesis-title">Thesis: "CHEMICAL CHARACTERIZATION OF <i>Melipona scutellaris</i> PRODUCTS AND EVALUATION OF THEIR ANTIBACTERIAL ACTIVITY AGAINST MULTIDRUG-RESISTANT STRAINS..."</p>
                     </div>
                     <div class="formation-card">
                         <p class="degree">Specialization in Biotechnology</p>
                         <p class="period">2023 - 2024</p>
-                        <p class="institution">Faculdade nica de Ipatinga (FUNIP)</p>
-                        <p class="thesis-title">Final Project: Institution waives the defense of the thesis or similar</p>
+                        <p class="institution">Única Faculty of Ipatinga (FUNIP)</p>
+                        <p class="thesis-title">Final project: Institution waives thesis defense or similar</p>
                     </div>
                     <div class="formation-card">
                         <p class="degree">Pedagogical Training in Biological Sciences</p>
-                        <p class="period">2026 - Cursando</p>
-                        <p class="institution">Centro Universitário Leonardo da Vinci (UNIASSELVI)</p>
-                        <p class="thesis-title">Final Project: In progress</p>
+                        <p class="period">2026 - In progress</p>
+                        <p class="institution">Leonardo da Vinci University Center (UNIASSELVI)</p>
+                        <p class="thesis-title">Final project: In progress</p>
                     </div>
                     <div class="formation-card">
                         <p class="degree">Bachelor in Biological Sciences</p>
                         <p class="period">2018 - 2023</p>
                         <p class="institution">Regional University of Cariri (URCA)</p>
-                        <p class="thesis-title">Final Project: "EFEITO DAS NOR-RIPARINAS I, II, III E IV NA MODIFICAO DA RESISTNCIA A CIPROFLOXACINA E AO BROMETO DE ETÍDIO EM CEPA K2068 DE <i>Staphylococcus aureus</i>..."</p>
+                        <p class="thesis-title">Thesis: "EFFECT OF NOR-RIPARINS I, II, III AND IV ON THE MODIFICATION OF RESISTANCE TO CIPROFLOXACIN AND ETHIDIUM BROMIDE IN K2068 STRAIN OF <i>Staphylococcus aureus</i>..."</p>
                     </div>
                 </div>
             </div>
@@ -110,11 +131,11 @@
                     <div class="citation-card">
                         <div class="count">119</div>
                         <div class="platform">Web of Science</div>
-                        <div class="h-index">Fator H: 6</div>
+                        <div class="h-index">H-Index: 6</div>
                     </div>
                     <div class="citation-card">
                         <div class="count">13</div>
-                        <div class="platform">Total publications</div>
+                        <div class="platform">Total published works</div>
                     </div>
                 </div>
             </div>
@@ -124,28 +145,26 @@
             <div class="container">
                 <h2>Scientific Publications</h2>
                 
-                <h3>Articles in Journals</h3>
+                <h3>Articles in Peer-Reviewed Journals</h3>
                 <ul class="publication-list">
-                    <li class="publication-item"><h4>Evaluation of the Activity of Amino Chalcone Against Staphylococcus Strains Harboring Efflux Pumps</h4><p class="authors">DONATO, ISYDRIO ALVES ; BARBOSA, CRISTINA RODRIGUES DOS SANTOS ; BEZERRA, ANTONIO HENRIQUE ; BEZERRA, SUIENY RODRIGUES ; ALMEIDA, RAY SILVA ; OLIVEIRA-TINTINO, CÍCERA DATIANE DE MORAIS ; ARAJO, ISAAC MOURA ; RODRIGUES, EWERTON YAGO DE SOUSA ; OLIVEIRA, MARIA YASMIN CNDIDO DE ; CAJAZEIRAS, FRANCISCO FERDINANDO ; DIAS, JAYZA MARIA LIMA ; GUEDES, JESYKA MACEDO ; CRISTINO, JSSICA HÍADE SILVA ; MARINHO, EMMANUEL SILVA ; MARINHO, MÁRCIA MACHADO ; SANTOS, HLCIO SILVA DOS ; COUTINHO, HENRIQUE DOUGLAS MELO ; TINTINO, SAULO RELISON ; MENEZES, IRWIN ROSE ALENCAR DE ; CUNHA, FRANCISCO ASSIS BEZERRA DA</p><p class="details">PHARMACEUTICALS, v. 18, p. 1629, 2025.</p><a href="http://dx.doi.org/10.3390/ph18111629" target="_blank" class="doi-link">View Article (DOI)</a></li>
-                    <li class="publication-item"><h4>Phenolic Compound Profile, Antimicrobial Activity, and Adjuvant Potential of Ethanolic Extracts From Bioproducts of <i>Melipona quinquefasciata</i> (Lepeletier, 1836).</h4><p class="authors">BEZERRA, SUIENY RODRIGUES ; BEZERRA, ANTONIO HENRIQUE ; RODRIGUES DOS SANTOS BARBOSA, CRISTINA ; MUNIZ, DEBORA FEITOSA ; DANTAS, DEBORA DE MENEZES ; DE SOUSA, JOSIVNIA TEIXEIRA ; MACDO, NAIR SILVA ; SILVEIRA, ZILDENE DE SOUSA ; GUILHERMINO DOS SANTOS, ANDRESSA ; DE OLIVEIRA, MARIA ALICY NERES ; LEITE, DBORA ODÍLIA DUARTE ; OLIVEIRA'TINTINO, DATIANE DE MORAIS ; MORAIS'BRAGA, MARIA FLAVIANA BEZERRA ; DA COSTA, JOS GALBERTO MARTINS ; COUTINHO, HENRIQUE DOUGLAS MELO ; DA CUNHA, FRANCISCO ASSIS BEZERRA</p><p class="details">CHEMISTRY & BIODIVERSITY, v. 22, p. 1-13, 2025.</p><a href="http://dx.doi.org/10.1002/cbdv.202500134" target="_blank" class="doi-link">View Article (DOI)</a></li>
-                    <li class="publication-item"><h4>Antibacterial Activity and Antibiotic Potentiation of <i>Melipona rufiventris</i> Bioproducts Against Multidrug-Resistant Bacteria</h4><p class="authors">HENRIQUE BEZERRA, ANTONIO; RODRIGUES BEZERRA, SUIENY; RODRIGUES DOS SANTOS BARBOSA, CRISTINA; FEITOSA MUNIZ, DBORA; DE MENEZES DANTAS, DBORA; SILVEIRA, ZILDENE DE SOUSA; SILVA MACDO, NAIR; FERREIRA DA SILVA, THAÍS; DATIANE DE MORAIS OLIVEIRA-TINTINO, CÍCERA; COUTINHO, HENRIQUE DOUGLAS DE MELO; DA COSTA, JOS GALBERTO MARTINS; SILVA DOS SANTOS, HLCIO; ASSIS BEZERRA DA CUNHA, FRANCISCO.</p><p class="details">Natural Product Communications, v.20, p.1 - 11, 2025.</p><a href="https://doi.org/10.1177/1934578x251349978" target="_blank" class="doi-link">View Article (DOI)</a></li>
-                    <li class="publication-item"><h4>Naringenin as potentiator of norfloxacin efficacy through inhibition of the NorA efflux pump in <i>Staphylococcus aureus</i></h4><p class="authors">MENEZES DANTAS, DEBORA DE; MACDO, NAIR SILVA; SOUSA SILVEIRA, ZILDENE DE; SANTOS BARBOSA, CRISTINA RODRIGUES DOS; MUNIZ, DBORA FEITOSA; BEZERRA, ANTNIO HENRIQUE; SOUSA, JOSIVNIA TEIXEIRA DE; ALENCAR, GABRIEL GONALVES; MORAIS OLIVEIRA-TINTINO, CÍCERA DATIANE DE; TINTINO, SAULO RELISON; DA ROCHA, MATHEUS NUNES; MARINHO, EMMANUEL SILVA; MARINHO, MÁRCIA MACHADO; DOS SANTOS, HLCIO SILVA; MELO COUTINHO, HENRIQUE DOUGLAS; CUNHA, FRANCISCO ASSIS BEZERRA DA.</p><p class="details">MICROBIAL PATHOGENESIS, v.203, p.107504, 2025.</p><a href="https://doi.org/10.1016/j.micpath.2025.107504" target="_blank" class="doi-link">View Article (DOI)</a></li>
-                    <li class="publication-item"><h4>Molecular docking and antibacterial and antibiotic-modifying activities of synthetic chalcone (2E)-1-(3¿-aminophenyl)-3-(4-dimethylaminophenyl)-prop-2-en-1-one in a MepA efflux pump-expressing <i>Staphylococcus aureus</i> strain</h4><p class="authors">DA SILVA, LARISSA; GONALVES, CICERA ALANE COELHO; BEZERRA, ANTONIO HENRIQUE; DOS SANTOS BARBOSA, CRISTINA RODRIGUES; ROCHA, JANAINA ESMERALDO; DE MATOS, YEDDA MARIA LOBO SOARES; DE OLIVEIRA, LÍGIA CLÁUDIA CASTRO; DOS SANTOS, HLCIO SILVA; COUTINHO, HENRIQUE DOUGLAS MELO; DA CUNHA, FRANCISCO ASSIS BEZERRA.</p><p class="details">FOLIA MICROBIOLOGICA, 2024.</p><a href="https://doi.org/10.1007/s12223-024-01221-9" target="_blank" class="doi-link">View Article (DOI)</a></li>
-                    <li class="publication-item"><h4>Chemical Characterization and Biological Activities of Jandaíra Stingless Bee Products ( <i>Melipona subnitida</i> , Ducke, 1911): A Brief Review</h4><p class="authors">DE MENEZES DANTAS, DBORA; RODRIGUES DOS SANTOS BARBOSA, CRISTINA; SILVA MACDO, NAIR; DE SOUSA SILVEIRA, ZILDENE; RODRIGUES BEZERRA, SUIENY; HENRIQUE BEZERRA, ANTONIO; LIRA DA SILVA, JOS BRUNO; MARTINS DA COSTA, JOS GALBERTO; SARMENTO SILVA, TANIA MARIA; DOUGLAS MELO COUTINHO, HENRIQUE; ASSIS BEZERRA DA CUNHA, FRANCISCO.</p><p class="details">CHEMISTRY & BIODIVERSITY, v.21, p.1 - 19, 2024.</p><a href="https://doi.org/10.1002/cbdv.202301407" target="_blank" class="doi-link">View Article (DOI)</a></li>
-                    <li class="publication-item"><h4>Evaluation of the antibacterial and inhibitory activity of the MepA efflux pump of <i>Staphylococcus aureus</i> by riparins I, II, III, and IV</h4><p class="authors">RODRIGUES DOS SANTOS BARBOSA, CRISTINA; MACDO, NAIR SILVA; DE SOUSA SILVEIRA, ZILDENE; ROCHA, JANAÍNA ESMERALDO; FREITAS, THIAGO SAMPAIO; MUNIZ, DBORA FEITOSA; ARAJO, ISAAC MOURA; DATIANE DE MORAIS OLIVEIRA-TINTINO, CÍCERA; MARINHO, EMMANUEL SILVA; NUNES DA ROCHA, MATHEUS; MARINHO, MARCIA MACHADO; BEZERRA, ANTONIO HENRIQUE; RIBEIRO DE SOUSA, GABRIELA; BARBOSA-FILHO, JOS MARIA; DE SOUZA-FERRARI, JAILTON; MELO COUTINHO, HENRIQUE DOUGLAS; SILVA DOS SANTOS, HLCIO; BEZERRA DA CUNHA, FRANCISCO ASSIS.</p><p class="details">ARCHIVES OF BIOCHEMISTRY AND BIOPHYSICS, v.748, p.109782, 2023.</p><a href="https://doi.org/10.1016/j.abb.2023.109782" target="_blank" class="doi-link">View Article (DOI)</a></li>
-                    <li class="publication-item"><h4>Bioactivities of isolated and synthetic riparins of Aniba riparia (NEES) MEZ (LAURACEAE): A brief review</h4><p class="authors">BARBOSA, CRISTINA RODRIGUES DOS SANTOS; BEZERRA, ANTNIO HENRIQUE; BEZERRA, SUIENY RODRIGUES; MACDO, NAIR SILVA; OLIVEIRA-TINTINO, CÍCERA DATIANE DE MORAIS; COSTA, JOS GALBERTO MARTINS DA; COUTINHO, HENRIQUE DOUGLAS MELO; DOS SANTOS, HELCIO SILVA; CUNHA, FRANCISCO ASSIS BEZERRA DA.</p><p class="details">Phytochemistry Letters, v.52, p.149 - 160, 2022.</p><a href="https://doi.org/10.1016/j.phytol.2022.10.009" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4>Evaluation of the Activity of Amino Chalcone Against Staphylococcus Strains Harboring Efflux Pumps</h4><p class="authors">DONATO, ISYDÓRIO ALVES ; BARBOSA, CRISTINA RODRIGUES DOS SANTOS ; BEZERRA, ANTONIO HENRIQUE ; BEZERRA, SUIENY RODRIGUES ; ALMEIDA, RAY SILVA ; OLIVEIRA-TINTINO, CÍCERA DATIANE DE MORAIS ; ARAÚJO, ISAAC MOURA ; RODRIGUES, EWERTON YAGO DE SOUSA ; OLIVEIRA, MARIA YASMIN CÂNDIDO DE ; CAJAZEIRAS, FRANCISCO FERDINANDO ; DIAS, JAYZA MARIA LIMA ; GUEDES, JESYKA MACEDO ; CRISTINO, JÉSSICA HÍADE SILVA ; MARINHO, EMMANUEL SILVA ; MARINHO, MÁRCIA MACHADO ; SANTOS, HÉLCIO SILVA DOS ; COUTINHO, HENRIQUE DOUGLAS MELO ; TINTINO, SAULO RELISON ; MENEZES, IRWIN ROSE ALENCAR DE ; CUNHA, FRANCISCO ASSIS BEZERRA DA</p><p class="details">PHARMACEUTICALS, v. 18, p. 1629, 2025.</p><a href="http://dx.doi.org/10.3390/ph18111629" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4>Phenolic Compound Profile, Antimicrobial Activity, and Adjuvant Potential of Ethanolic Extracts From Bioproducts of <i>Melipona quinquefasciata</i> (Lepeletier, 1836).</h4><p class="authors">BEZERRA, SUIENY RODRIGUES ; BEZERRA, ANTONIO HENRIQUE ; RODRIGUES DOS SANTOS BARBOSA, CRISTINA ; MUNIZ, DEBORA FEITOSA ; DANTAS, DEBORA DE MENEZES ; DE SOUSA, JOSIVÂNIA TEIXEIRA ; MACÊDO, NAIR SILVA ; SILVEIRA, ZILDENE DE SOUSA ; GUILHERMINO DOS SANTOS, ANDRESSA ; DE OLIVEIRA, MARIA ALICY NERES ; LEITE, DÉBORA ODÍLIA DUARTE ; OLIVEIRA-TINTINO, DATIANE DE MORAIS ; MORAIS-BRAGA, MARIA FLAVIANA BEZERRA ; DA COSTA, JOSÉ GALBERTO MARTINS ; COUTINHO, HENRIQUE DOUGLAS MELO ; DA CUNHA, FRANCISCO ASSIS BEZERRA</p><p class="details">CHEMISTRY & BIODIVERSITY, v. 22, p. 1-13, 2025.</p><a href="http://dx.doi.org/10.1002/cbdv.202500134" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4>Antibacterial Activity and Antibiotic Potentiation of <i>Melipona rufiventris</i> Bioproducts Against Multidrug-Resistant Bacteria</h4><p class="authors">HENRIQUE BEZERRA, ANTONIO; RODRIGUES BEZERRA, SUIENY; RODRIGUES DOS SANTOS BARBOSA, CRISTINA; FEITOSA MUNIZ, DÉBORA; DE MENEZES DANTAS, DÉBORA; SILVEIRA, ZILDENE DE SOUSA; SILVA MACÊDO, NAIR; FERREIRA DA SILVA, THAÍS; DATIANE DE MORAIS OLIVEIRA-TINTINO, CÍCERA; COUTINHO, HENRIQUE DOUGLAS DE MELO; DA COSTA, JOSÉ GALBERTO MARTINS; SILVA DOS SANTOS, HÉLCIO; ASSIS BEZERRA DA CUNHA, FRANCISCO.</p><p class="details">Natural Product Communications, v.20, p.1 - 11, 2025.</p><a href="https://doi.org/10.1177/1934578x251349978" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4>Naringenin as potentiator of norfloxacin efficacy through inhibition of the NorA efflux pump in <i>Staphylococcus aureus</i></h4><p class="authors">MENEZES DANTAS, DEBORA DE; MACÊDO, NAIR SILVA; SOUSA SILVEIRA, ZILDENE DE; SANTOS BARBOSA, CRISTINA RODRIGUES DOS; MUNIZ, DÉBORA FEITOSA; BEZERRA, ANTÔNIO HENRIQUE; SOUSA, JOSIVÂNIA TEIXEIRA DE; ALENCAR, GABRIEL GONÇALVES; MORAIS OLIVEIRA-TINTINO, CÍCERA DATIANE DE; TINTINO, SAULO RELISON; DA ROCHA, MATHEUS NUNES; MARINHO, EMMANUEL SILVA; MARINHO, MÁRCIA MACHADO; DOS SANTOS, HÉLCIO SILVA; MELO COUTINHO, HENRIQUE DOUGLAS; CUNHA, FRANCISCO ASSIS BEZERRA DA.</p><p class="details">MICROBIAL PATHOGENESIS, v.203, p.107504, 2025.</p><a href="https://doi.org/10.1016/j.micpath.2025.107504" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4>Molecular docking and antibacterial and antibiotic-modifying activities of synthetic chalcone (2E)-1-(3-aminophenyl)-3-(4-dimethylaminophenyl)-prop-2-en-1-one in a MepA efflux pump-expressing <i>Staphylococcus aureus</i> strain</h4><p class="authors">DA SILVA, LARISSA; GONÇALVES, CICERA ALANE COELHO; BEZERRA, ANTONIO HENRIQUE; DOS SANTOS BARBOSA, CRISTINA RODRIGUES; ROCHA, JANAINA ESMERALDO; DE MATOS, YEDDA MARIA LOBO SOARES; DE OLIVEIRA, LÍGIA CLÁUDIA CASTRO; DOS SANTOS, HÉLCIO SILVA; COUTINHO, HENRIQUE DOUGLAS MELO; DA CUNHA, FRANCISCO ASSIS BEZERRA.</p><p class="details">FOLIA MICROBIOLOGICA, 2024.</p><a href="https://doi.org/10.1007/s12223-024-01221-9" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4>Chemical Characterization and Biological Activities of Jandaíra Stingless Bee Products (<i>Melipona subnitida</i>, Ducke, 1911): A Brief Review</h4><p class="authors">DE MENEZES DANTAS, DÉBORA; RODRIGUES DOS SANTOS BARBOSA, CRISTINA; SILVA MACÊDO, NAIR; DE SOUSA SILVEIRA, ZILDENE; RODRIGUES BEZERRA, SUIENY; HENRIQUE BEZERRA, ANTONIO; LIRA DA SILVA, JOSÉ BRUNO; MARTINS DA COSTA, JOSÉ GALBERTO; SARMENTO SILVA, TANIA MARIA; DOUGLAS MELO COUTINHO, HENRIQUE; ASSIS BEZERRA DA CUNHA, FRANCISCO.</p><p class="details">CHEMISTRY & BIODIVERSITY, v.21, p.1 - 19, 2024.</p><a href="https://doi.org/10.1002/cbdv.202301407" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4>Evaluation of the antibacterial and inhibitory activity of the MepA efflux pump of <i>Staphylococcus aureus</i> by riparins I, II, III, and IV</h4><p class="authors">RODRIGUES DOS SANTOS BARBOSA, CRISTINA; MACÊDO, NAIR SILVA; DE SOUSA SILVEIRA, ZILDENE; ROCHA, JANAÍNA ESMERALDO; FREITAS, THIAGO SAMPAIO; MUNIZ, DÉBORA FEITOSA; ARAÚJO, ISAAC MOURA; DATIANE DE MORAIS OLIVEIRA-TINTINO, CÍCERA; MARINHO, EMMANUEL SILVA; NUNES DA ROCHA, MATHEUS; MARINHO, MARCIA MACHADO; BEZERRA, ANTONIO HENRIQUE; RIBEIRO DE SOUSA, GABRIELA; BARBOSA-FILHO, JOSÉ MARIA; DE SOUZA-FERRARI, JAILTON; MELO COUTINHO, HENRIQUE DOUGLAS; SILVA DOS SANTOS, HÉLCIO; BEZERRA DA CUNHA, FRANCISCO ASSIS.</p><p class="details">ARCHIVES OF BIOCHEMISTRY AND BIOPHYSICS, v.748, p.109782, 2023.</p><a href="https://doi.org/10.1016/j.abb.2023.109782" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4>Bioactivities of isolated and synthetic riparins of <i>Aniba riparia</i> (NEES) MEZ (LAURACEAE): A brief review</h4><p class="authors">BARBOSA, CRISTINA RODRIGUES DOS SANTOS; BEZERRA, ANTÔNIO HENRIQUE; BEZERRA, SUIENY RODRIGUES; MACÊDO, NAIR SILVA; OLIVEIRA-TINTINO, CÍCERA DATIANE DE MORAIS; COSTA, JOSÉ GALBERTO MARTINS DA; COUTINHO, HENRIQUE DOUGLAS MELO; DOS SANTOS, HELCIO SILVA; CUNHA, FRANCISCO ASSIS BEZERRA DA.</p><p class="details">Phytochemistry Letters, v.52, p.149 - 160, 2022.</p><a href="https://doi.org/10.1016/j.phytol.2022.10.009" target="_blank" class="doi-link">View Article (DOI)</a></li>
                     <li class="publication-item"><h4>Antibacterial activity of eugenol on the IS-58 strain of <i>Staphylococcus aureus</i> resistant to tetracycline and toxicity in <i>Drosophila melanogaster</i></h4><p class="authors">BEZERRA, SUIENY RODRIGUES; BEZERRA, ANTONIO HENRIQUE; DE SOUSA SILVEIRA, ZILDENE; MACEDO, NAIR SILVA; DOS SANTOS BARBOSA, CRISTINA RODRIGUES; MUNIZ, DEBORA FEITOSA; SAMPAIO DOS SANTOS, JOYCY FRANCELY; MELO COUTINHO, HENRIQUE DOUGLAS; BEZERRA DA CUNHA, FRANCISCO ASSIS.</p><p class="details">MICROBIAL PATHOGENESIS, v.165, p.105456, 2022.</p><a href="https://doi.org/10.1016/j.micpath.2022.105456" target="_blank" class="doi-link">View Article (DOI)</a></li>
-                    <li class="publication-item"><h4>Evaluation of ellagic acid and gallic acid as efflux pump inhibitors in strains of <i>Staphylococcus aureus</i></h4><p class="authors">MACDO, NAIR SILVA; BARBOSA, CRISTINA RODRIGUES DOS SANTOS; BEZERRA, ANTONIO HENRIQUE; SILVEIRA, ZILDENE DE SOUSA; DA SILVA, LARISSA; COUTINHO, HENRIQUE DOUGLAS MELO; DASHTI, SAEID; KIM, BONGLEE; DA CUNHA, FRANCISCO ASSIS BEZERRA; DA SILVA, MARCIA VANUSA.</p><p class="details">Biology Open, v.11, p.1 - 7, 2022.</p><a href="https://doi.org/10.1242/bio.059434" target="_blank" class="doi-link">View Article (DOI)</a></li>
-                    <li class="publication-item"><h4>Effect of estragole over the RN4220 <i>Staphylococcus aureus</i> strain and its toxicity in <i>Drosophila melanogaster</i></h4><p class="authors">BEZERRA, ANTONIO HENRIQUE; BEZERRA, SUIENY RODRIGUES; MACDO, NAIR SILVA; DE SOUSA SILVEIRA, ZILDENE; DOS SANTOS BARBOSA, CRISTINA RODRIGUES; DE FREITAS, THIAGO SAMPAIO; MUNIZ, DBORA FEITOSA; DE SOUSA JNIOR, DÁRCIO LUIZ; JNIOR, JOS PINTO SIQUEIRA; DONATO, ISYDRIO ALVES; COUTINHO, HENRIQUE DOUGLAS MELO; DA CUNHA, FRANCISCO ASSIS BEZERRA.</p><p class="details">LIFE SCIENCES, v.264, p.118675, 2021.</p><a href="https://doi.org/10.1016/j.lfs.2020.118675" target="_blank" class="doi-link">View Article (DOI)</a></li>
-                    <li class="publication-item"><h4><i>Caesalpinia ferrea</i> C. Mart. (Fabaceae) Phytochemistry, Ethnobotany, and Bioactivities: A Review</h4><p class="authors">MACDO, NAIR SILVA; SILVEIRA, ZILDENE DE SOUSA; BEZERRA, ANTONIO HENRIQUE; COSTA, JOS GALBERTO MARTINS DA; COUTINHO, HENRIQUE DOUGLAS MELO; ROMANO, BARBARA; CAPASSO, RAFFAELE; CUNHA, FRANCISCO ASSIS BEZERRA DA; DA SILVA, MÁRCIA VANUSA.</p><p class="details">MOLECULES, v.25, p.3831 - 33, 2020.</p><a href="https://doi.org/10.3390/molecules25173831" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4>Evaluation of ellagic acid and gallic acid as efflux pump inhibitors in strains of <i>Staphylococcus aureus</i></h4><p class="authors">MACÊDO, NAIR SILVA; BARBOSA, CRISTINA RODRIGUES DOS SANTOS; BEZERRA, ANTONIO HENRIQUE; SILVEIRA, ZILDENE DE SOUSA; DA SILVA, LARISSA; COUTINHO, HENRIQUE DOUGLAS MELO; DASHTI, SAEID; KIM, BONGLEE; DA CUNHA, FRANCISCO ASSIS BEZERRA; DA SILVA, MARCIA VANUSA.</p><p class="details">Biology Open, v.11, p.1 - 7, 2022.</p><a href="https://doi.org/10.1242/bio.059434" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4>Effect of estragole over the RN4220 <i>Staphylococcus aureus</i> strain and its toxicity in <i>Drosophila melanogaster</i></h4><p class="authors">BEZERRA, ANTONIO HENRIQUE; BEZERRA, SUIENY RODRIGUES; MACÊDO, NAIR SILVA; DE SOUSA SILVEIRA, ZILDENE; DOS SANTOS BARBOSA, CRISTINA RODRIGUES; DE FREITAS, THIAGO SAMPAIO; MUNIZ, DÉBORA FEITOSA; DE SOUSA JÚNIOR, DÁRCIO LUIZ; JÚNIOR, JOSÉ PINTO SIQUEIRA; DONATO, ISYDÓRIO ALVES; COUTINHO, HENRIQUE DOUGLAS MELO; DA CUNHA, FRANCISCO ASSIS BEZERRA.</p><p class="details">LIFE SCIENCES, v.264, p.118675, 2021.</p><a href="https://doi.org/10.1016/j.lfs.2020.118675" target="_blank" class="doi-link">View Article (DOI)</a></li>
+                    <li class="publication-item"><h4><i>Caesalpinia ferrea</i> C. Mart. (Fabaceae) Phytochemistry, Ethnobotany, and Bioactivities: A Review</h4><p class="authors">MACÊDO, NAIR SILVA; SILVEIRA, ZILDENE DE SOUSA; BEZERRA, ANTONIO HENRIQUE; COSTA, JOSÉ GALBERTO MARTINS DA; COUTINHO, HENRIQUE DOUGLAS MELO; ROMANO, BARBARA; CAPASSO, RAFFAELE; CUNHA, FRANCISCO ASSIS BEZERRA DA; DA SILVA, MÁRCIA VANUSA.</p><p class="details">MOLECULES, v.25, p.3831 - 33, 2020.</p><a href="https://doi.org/10.3390/molecules25173831" target="_blank" class="doi-link">View Article (DOI)</a></li>
                 </ul>
-
-
 
                 <h3 style="margin-top: 3rem;">Book Chapters</h3>
                 <ul class="publication-list">
-                    <li class="publication-item"><h4>O PET-SADE COMO INSTRUMENTO PARA A ARTICULAO DO PROFISSIONAL BILOGO NA SADE: NARRATIVAS DA FORMAO E DOS DESAFIOS ENCONTRADOS NA PRÁTICA</h4><p class="authors">da SILVA, L.; GOMES, N. T. P.; SILVA, L. Y. S.; GOLCALVES, C. A. C.; Pessoa, R. T.; BEZERRA, S. R.; BATISTA, P. R.; CARVALHO, M. N. M.; BEZERRA, A. H.; MACHADO, S. T. S.; LIMA, A. K. A.; MACEDO, N. S..</p><p class="details">In: Ciências da saúde: pluralidade dos aspectos que interferem na saúde humana 10. Ponta Grossa - PR: Atena Editora, 2022.</p><a href="https://doi.org/10.22533/at.ed.42122140221" target="_blank" class="doi-link">View Chapter (DOI)</a></li>
-                    <li class="publication-item"><h4>INVESTIGAO DA DISTRIBUIO DOS CASOS DEESQUISTOSSOMOSE MANSNICA NO BRASIL E SUAS PRINCIPAIS FORMAS CLÍNICAS  UMA REVISO DE LITERATURA</h4><p class="authors">da SILVA, L.; CORDEIRO, P. P. M.; GOMES, N. T. P.; SILVA, L. Y. S.; GOLCALVES, C. A. C.; Pessoa, R. T.; MACEDO, N. S.; CARVALHO, M. N. M.; SCHERF, J. R.; BATISTA, P. R.; BEZERRA, A. H.; BEZERRA, S. R..</p><p class="details">In: A pesquisa em ciências biológicas: Desafios atuais e perspectivas futuras. Ponta Grossa - PR: Atena Editora, 2021.</p><a href="https://doi.org/10.22533/at.ed.30021041013" target="_blank" class="doi-link">View Chapter (DOI)</a></li>
+                    <li class="publication-item"><h4>THE PET-HEALTH AS AN INSTRUMENT FOR BIOLOGIST ARTICULATION IN HEALTH: NARRATIVES OF FORMATION AND CHALLENGES ENCOUNTERED IN PRACTICE</h4><p class="authors">da SILVA, L.; GOMES, N. T. P.; SILVA, L. Y. S.; GOLCALVES, C. A. C.; Pessoa, R. T.; BEZERRA, S. R.; BATISTA, P. R.; CARVALHO, M. N. M.; BEZERRA, A. H.; MACHADO, S. T. S.; LIMA, A. K. A.; MACEDO, N. S..</p><p class="details">In: Ciências da saúde: pluralidade dos aspectos que interferem na saúde humana 10. Ponta Grossa - PR: Atena Editora, 2022.</p><a href="https://doi.org/10.22533/at.ed.42122140221" target="_blank" class="doi-link">View Chapter (DOI)</a></li>
+                    <li class="publication-item"><h4>INVESTIGATION OF THE DISTRIBUTION OF SCHISTOSOMA MANSONI CASES IN BRAZIL AND ITS MAIN CLINICAL FORMS – A LITERATURE REVIEW</h4><p class="authors">da SILVA, L.; CORDEIRO, P. P. M.; GOMES, N. T. P.; SILVA, L. Y. S.; GOLCALVES, C. A. C.; Pessoa, R. T.; MACEDO, N. S.; CARVALHO, M. N. M.; SCHERF, J. R.; BATISTA, P. R.; BEZERRA, A. H.; BEZERRA, S. R..</p><p class="details">In: A pesquisa em ciências biológicas: Desafios atuais e perspectivas futuras. Ponta Grossa - PR: Atena Editora, 2021.</p><a href="https://doi.org/10.22533/at.ed.30021041013" target="_blank" class="doi-link">View Chapter (DOI)</a></li>
                 </ul>
             </div>
         </section>
@@ -155,19 +174,19 @@
                 <h2>Research Projects</h2>
                 <div class="professional-grid">
                     <div class="grid-item">
-                        <h3>AVALIAO ANTIBACTERIANA E ANTIFNGICA DOS CONSTITUINTES DE <i>Melipona rufiventris</i>...</h3>
-                        <p><strong>Period:</strong> 2025 - Atual</p>
-                        <p><strong>Description:</strong> Investigar a ação antibacteriana, antifúngica e a inibição de bombas de efluxo pelos constituintes de extratos de <i>M. rufiventris</i>, utilizando ensaios microbiológicos, cromatografia (HPLC/UPLC) e simulações de docagem e dinâmica molecular.</p>
+                        <h3>ANTIBACTERIAL AND ANTIFUNGAL EVALUATION OF <i>Melipona rufiventris</i> CONSTITUENTS...</h3>
+                        <p><strong>Period:</strong> 2025 - Present</p>
+                        <p><strong>Description:</strong> Investigate the antibacterial and antifungal action and the inhibition of efflux pumps by the constituents of <i>M. rufiventris</i> extracts, using microbiological assays, chromatography (HPLC/UPLC), and molecular docking and dynamics simulations.</p>
                     </div>
                     <div class="grid-item">
-                        <h3>CARACTERIZAO QUÍMICA E ATIVIDADE ANTIBACTERIANA DE PRODUTOS DE <i>Melipona scutellaris</i>...</h3>
+                        <h3>CHEMICAL CHARACTERIZATION AND ANTIBACTERIAL ACTIVITY OF <i>Melipona scutellaris</i> PRODUCTS...</h3>
                         <p><strong>Period:</strong> 2023 - 2025</p>
-                        <p><strong>Description:</strong> Produzir e caracterizar o perfil químico de extratos de produtos da abelha M. scutellaris e avaliar sua atividade antibacteriana e de modificação de antibióticos contra cepas multirresistentes.</p>
+                        <p><strong>Description:</strong> Produce and characterize the chemical profile of extracts from <i>M. scutellaris</i> products and evaluate their antibacterial and antibiotic-modifying activity against multidrug-resistant strains.</p>
                     </div>
                     <div class="grid-item">
-                        <h3>Toxicidade de Moléculas de Riparinas e Avaliação de suas Atividades em Modelo Procarionte</h3>
-                        <p><strong>Period:</strong> 2020 - Atual</p>
-                        <p><strong>Description:</strong> Investigar a toxicidade de Riparinas em <i>Drosophila melanogaster</i> e avaliar sua atividade na reversão de Bombas de Efluxo de <i>Staphylococcus aureus</i> através de ensaios <i>in vivo</i>, <i>in vitro</i> e <i>in silico</i>.</p>
+                        <h3>Toxicity of Riparin Molecules and Evaluation of their Activities in a Prokaryotic Model</h3>
+                        <p><strong>Period:</strong> 2020 - Present</p>
+                        <p><strong>Description:</strong> Investigate the toxicity of Riparins in <i>Drosophila melanogaster</i> and evaluate their activity in the reversal of Efflux Pumps of <i>Staphylococcus aureus</i> through <i>in vivo</i>, <i>in vitro</i>, and <i>in silico</i> assays.</p>
                     </div>
                 </div>
             </div>
@@ -178,47 +197,47 @@
                 <h2>Activities and Complementary Education</h2>
                 <div class="professional-grid">
                     <div class="grid-item">
-                        <h3>Atividades Acadêmicas</h3>
+                        <h3>Academic Activities</h3>
                         <ul>
-                            <li><strong>Journal Reviewer:</strong> International journal of molecular sciences (2025 - Atual)</li>
-                            <li><strong>Journal Reviewer:</strong> PLANTS (2024 - Atual)</li>
-                            <li><strong>Examining Board Member:</strong> VIII SEMANA UNIVERSITÁRIA DA URCA - XXVI SEMANA DE INICIAO CIENTÍFICA DA URCA (2023)</li>
-                            <li><strong>Examining Board Member:</strong> XVII SEMABIO 17° Semana da Biologia: O papel do biólogo na sociedade contemporânea (2023)</li>
-                            <li><strong>Event Organization:</strong> I Seminario de Divulgação Científica e Parcerias Estratégicas do PPQB (2021); LECTURES DO PPQB (2019); Semana do Meio Ambiente - SEMEIA (2019)</li>
+                            <li><strong>Journal Reviewer:</strong> International journal of molecular sciences (2025 - Present)</li>
+                            <li><strong>Journal Reviewer:</strong> PLANTS (2024 - Present)</li>
+                            <li><strong>Examining Board Member:</strong> VIII URCA UNIVERSITY WEEK - XXVI URCA SCIENTIFIC INITIATION WEEK (2023)</li>
+                            <li><strong>Examining Board Member:</strong> XVII SEMABIO 17th Biology Week: The role of the biologist in contemporary society (2023)</li>
+                            <li><strong>Event Organization:</strong> I Seminar on Scientific Dissemination and Strategic Partnerships of PPQB (2021); PPQB LECTURES (2019); Environment Week - SEMEIA (2019)</li>
                         </ul>
                     </div>
                     <div class="grid-item complementary-courses">
                         <h3>Complementary Education</h3>
                         <ul>
-                            <li><p class="course-title">Serpentes: Information Básicas (30h)</p><p class="institution">Instituto Butantan, 2023</p></li>
-                            <li><p class="course-title">INTRODUO  DOCAGEM MOLECULAR (8h)</p><p class="institution">URCA, 2023</p></li>
-                            <li><p class="course-title">Preparo e Manejo do Solo para Produção Orgânica de Fruteiras (32h)</p><p class="institution">EMBRAPA, 2022</p></li>
-                            <li><p class="course-title">Biossegurança em foco (45h)</p><p class="institution">FIOCRUZ-PE, 2022</p></li>
-                            <li><p class="course-title">Biossegurança (50h)</p><p class="institution">FIOCRUZ-PE, 2022</p></li>
-                            <li><p class="course-title">Introdução ao Acesso a Patrimônio Genético Nativo e Conhecimentos Tradicionais (10h)</p><p class="institution">EMBRAPA, 2021</p></li>
-                            <li><p class="course-title">Uma Introdução ao Marxismo (4h)</p><p class="institution">URCA, 2021</p></li>
-                            <li><p class="course-title">Ferramentas de Bioinformática para Análise de Proteínas e Peptídeos (7h)</p><p class="institution">Escola do Vira Lata, 2021</p></li>
-                            <li><p class="course-title">Iniciação em Programação Python para Análise de Bioinformática (7h)</p><p class="institution">Escola do Vira Lata, 2021</p></li>
-                            <li><p class="course-title">Síndrome de Polinização e a Ecologia de Polinizadores? (3h)</p><p class="institution">Instituto Federal Farroupilha, 2021</p></li>
-                            <li><p class="course-title">Discutindo Gênero e Sexualidade no Ensino de Ciências e Biologia (3h)</p><p class="institution">Instituto Federal Farroupilha, 2021</p></li>
-                            <li><p class="course-title">Microscopia Caseira e o Ensino de Ciências: Pesquisa e Extensão (3h)</p><p class="institution">Instituto Federal Farroupilha, 2021</p></li>
-                            <li><p class="course-title">Entomologia Forense Conceitos e Aplicações (3h)</p><p class="institution">Instituto Federal Farroupilha, 2021</p></li>
-                            <li><p class="course-title">Agrobiodiversidade: Importância e Estratégias de Conservação (3h)</p><p class="institution">Instituto Federal Farroupilha, 2021</p></li>
-                            <li><p class="course-title">Acidentes por Animais Peçonhentos e Venenosos: Identificação, Diagnóstico e (3h)</p><p class="institution">Instituto Federal Farroupilha, 2021</p></li>
-                            <li><p class="course-title">Meliponicultura urbana (12h)</p><p class="institution">EMBRAPA, 2021</p></li>
-                            <li><p class="course-title">Fundamentos de Estatística (60h)</p><p class="institution">Coordenação de Aperfeiçoamento de Pessoal de Nível Superior, 2021</p></li>
-                            <li><p class="course-title">ECOLOGIA E CONSERVAO DE MAMÍFEROS EM TEMPOS DE PANDEMIA (8h)</p><p class="institution">URCA, 2020</p></li>
-                            <li><p class="course-title">Investigação de produtos naturais para o controle de microrganismos (4h)</p><p class="institution">URCA, 2020</p></li>
-                            <li><p class="course-title">Produção e extração de enzimas de interesse farmacêutico (4h)</p><p class="institution">URCA, 2020</p></li>
-                            <li><p class="course-title">Segurança Química em Laboratórios de Ensino e Pesquisa (40h)</p><p class="institution">Escola Nacional de Administração Pública, 2020</p></li>
-                            <li><p class="course-title">Vírus respiratórios emergentes, incluindo o COVID-19 (4h)</p><p class="institution">UFRN, 2020</p></li>
-                            <li><p class="course-title">ANATOMO-FISIOLOGIA DO MSCULO LISO E APLICAES EXPERIMENTAIS EX VIVO NO CO (8h)</p><p class="institution">URCA, 2020</p></li>
-                            <li><p class="course-title">Técnicas moleculares para detecção de resistência antimicrobiana (8h)</p><p class="institution">URCA, 2020</p></li>
-                            <li><p class="course-title">PROSPECO DE COMPOSTOS BIOATIVOS EM VASOS SANGUÍNEOS DE CORDES HUMBILICAI (8h)</p><p class="institution">URCA, 2020</p></li>
-                            <li><p class="course-title">MTODOS DE PURIFICAO E CARACTERIZAO DE PROTEÍNAS (8h)</p><p class="institution">URCA, 2019</p></li>
-                            <li><p class="course-title">Dendrologia (8h)</p><p class="institution">URCA, 2018</p></li>
-                            <li><p class="course-title">Desafios da Conservação de Répteis e Anfíbios na Região Sul Cearense (80h)</p><p class="institution">URCA, 2018</p></li>
-                            <li><p class="course-title">Manuseio de Animais em Testes Experimentais (8h)</p><p class="institution">URCA, 2018</p></li>
+                            <li><p class="course-title">Snakes: Basic Information (30h)</p><p class="institution">Butantan Institute, 2023</p></li>
+                            <li><p class="course-title">INTRODUCTION TO MOLECULAR DOCKING (8h)</p><p class="institution">URCA, 2023</p></li>
+                            <li><p class="course-title">Soil Preparation and Management for Organic Fruit Production (32h)</p><p class="institution">EMBRAPA, 2022</p></li>
+                            <li><p class="course-title">Biosafety in focus (45h)</p><p class="institution">FIOCRUZ-PE, 2022</p></li>
+                            <li><p class="course-title">Biosafety (50h)</p><p class="institution">FIOCRUZ-PE, 2022</p></li>
+                            <li><p class="course-title">Introduction to Access to Native Genetic Heritage and Traditional Knowledge (10h)</p><p class="institution">EMBRAPA, 2021</p></li>
+                            <li><p class="course-title">An Introduction to Marxism (4h)</p><p class="institution">URCA, 2021</p></li>
+                            <li><p class="course-title">Bioinformatics Tools for Protein and Peptide Analysis (7h)</p><p class="institution">Vira Lata School, 2021</p></li>
+                            <li><p class="course-title">Introduction to Python Programming for Bioinformatics Analysis (7h)</p><p class="institution">Vira Lata School, 2021</p></li>
+                            <li><p class="course-title">Pollination Syndrome and Pollinator Ecology (3h)</p><p class="institution">Farroupilha Federal Institute, 2021</p></li>
+                            <li><p class="course-title">Discussing Gender and Sexuality in Science and Biology Teaching (3h)</p><p class="institution">Farroupilha Federal Institute, 2021</p></li>
+                            <li><p class="course-title">Homemade Microscopy and Science Teaching: Research and Extension (3h)</p><p class="institution">Farroupilha Federal Institute, 2021</p></li>
+                            <li><p class="course-title">Forensic Entomology Concepts and Applications (3h)</p><p class="institution">Farroupilha Federal Institute, 2021</p></li>
+                            <li><p class="course-title">Agrobiodiversity: Importance and Conservation Strategies (3h)</p><p class="institution">Farroupilha Federal Institute, 2021</p></li>
+                            <li><p class="course-title">Accidents by Venomous Animals: Identification, Diagnosis (3h)</p><p class="institution">Farroupilha Federal Institute, 2021</p></li>
+                            <li><p class="course-title">Urban Meliponiculture (12h)</p><p class="institution">EMBRAPA, 2021</p></li>
+                            <li><p class="course-title">Fundamentals of Statistics (60h)</p><p class="institution">Coordination for the Improvement of Higher Education Personnel, 2021</p></li>
+                            <li><p class="course-title">ECOLOGY AND CONSERVATION OF MAMMALS IN TIMES OF PANDEMIC (8h)</p><p class="institution">URCA, 2020</p></li>
+                            <li><p class="course-title">Investigation of natural products for the control of microorganisms (4h)</p><p class="institution">URCA, 2020</p></li>
+                            <li><p class="course-title">Production and extraction of enzymes of pharmaceutical interest (4h)</p><p class="institution">URCA, 2020</p></li>
+                            <li><p class="course-title">Chemical Safety in Teaching and Research Laboratories (40h)</p><p class="institution">National School of Public Administration, 2020</p></li>
+                            <li><p class="course-title">Emerging respiratory viruses, including COVID-19 (4h)</p><p class="institution">UFRN, 2020</p></li>
+                            <li><p class="course-title">ANATOMY-PHYSIOLOGY OF SMOOTH MUSCLE AND EX VIVO EXPERIMENTAL APPLICATIONS (8h)</p><p class="institution">URCA, 2020</p></li>
+                            <li><p class="course-title">Molecular techniques for the detection of antimicrobial resistance (8h)</p><p class="institution">URCA, 2020</p></li>
+                            <li><p class="course-title">PROSPECTION OF BIOACTIVE COMPOUNDS IN UMBILICAL BLOOD VESSELS (8h)</p><p class="institution">URCA, 2020</p></li>
+                            <li><p class="course-title">METHODS OF PROTEIN PURIFICATION AND CHARACTERIZATION (8h)</p><p class="institution">URCA, 2019</p></li>
+                            <li><p class="course-title">Dendrology (8h)</p><p class="institution">URCA, 2018</p></li>
+                            <li><p class="course-title">Challenges of Reptile and Amphibian Conservation in the Southern Ceará Region (80h)</p><p class="institution">URCA, 2018</p></li>
+                            <li><p class="course-title">Animal Handling in Experimental Tests (8h)</p><p class="institution">URCA, 2018</p></li>
                         </ul>
                     </div>
                 </div>
@@ -226,9 +245,9 @@
         </section>
     </main>
     
-    <div class="container print-hide" style="text-align: center; margin-top: 3rem; margin-bottom: 3rem;">
-        <button id="btn-print" class="doi-link" style="margin-right: 1rem; cursor: pointer; border: none; font-size: 1rem; font-family: inherit;"><i class="fas fa-print"></i> Print page</button>
-        <button id="btn-pdf" class="doi-link" style="cursor: pointer; border: none; font-size: 1rem; font-family: inherit;"><i class="fas fa-file-pdf"></i> Download PDF</button>
+    <div class="container print-hide" style="text-align: center; margin-top: 3rem; margin-bottom: 3rem; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <button id="btn-print" class="doi-link" style="cursor: pointer; border: none; font-size: 1.1rem; font-family: inherit; padding: 12px 25px;"><i class="fas fa-print"></i> Print page</button>
+        <button id="btn-pdf" class="doi-link" style="cursor: pointer; border: none; font-size: 1.1rem; font-family: inherit; padding: 12px 25px;"><i class="fas fa-file-pdf"></i> Download PDF</button>
     </div>
 
     <footer id="contact" class="main-footer">
@@ -245,9 +264,4 @@
 
     <script src="js/script.js"></script>
 </body>
-
 </html>
-
-
-
-

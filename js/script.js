@@ -111,4 +111,11 @@ document.addEventListener('DOMContentLoaded', () => {
             if (wasDark) body.classList.add('dark-mode');
         });
     });
+
+    // Mobile Hamburger Menu
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navLinksList = document.querySelector('.nav-links');
+    mobileMenu?.addEventListener('click', () => {
+        navLinksList.classList.toggle('active');
+    });
 });
