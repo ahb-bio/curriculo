@@ -1,58 +1,45 @@
-# Portfólio de Pesquisador - Antonio Henrique Bezerra
+# Portfólio acadêmico | Antonio Henrique Bezerra
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[Visitar o site](https://ahb-bio.github.io/curriculo/) · [Licença MIT](LICENSE)
 
-Este é o repositório do site de portfólio profissional de Antonio Henrique Bezerra, Doutorando em Química Biológica. O site foi projetado para ser uma versão digital completa e detalhada de seu currículo, destacando sua formação acadêmica, publicações científicas e projetos de pesquisa.
+Currículo e portfólio de Antonio Henrique Bezerra, doutorando em Química Biológica na Universidade Regional do Cariri (URCA) e pesquisador no LABSEMA. O site reúne formação, publicações, projetos e atividades. Sua pesquisa aborda produtos naturais de abelhas sem ferrão e seu potencial no combate à resistência bacteriana.
 
-### ✨ Features
+## O que você encontra
 
-* **Design de Página Única:** Toda a informação é apresentada de forma fluida em uma única página com navegação suave.
-* **Responsivo:** O layout se adapta a diferentes tamanhos de tela, de desktops a dispositivos móveis.
-* **Animações Sutis:** Efeitos de fade-in ao rolar a página para uma experiência de usuário mais dinâmica.
-* **Seções Detalhadas:** Áreas específicas para Formação Acadêmica, Publicações (com links DOI), Projetos de Pesquisa, Atividades Acadêmicas e mais.
-* **Contato Direto:** Rodapé com links diretos para E-mail e WhatsApp.
+- **Publicações científicas:** busca por título, autor ou DOI, filtros por ano e tipo (artigo ou capítulo), links para as publicações e autoria completa expansível.
+- **Formação e pesquisa:** linha do tempo da formação acadêmica, projetos em abas e painéis separados para atividades acadêmicas e formação complementar.
+- **Métricas de citação:** valores cadastrados manualmente, sem sincronização automática com Google Scholar, Scopus ou Web of Science.
+- **Navegação:** layout para computador e celular, temas claro e escuro, grafismos científicos e animações guiadas pela rolagem. As animações podem ser desativadas no menu e respeitam a preferência do sistema por movimento reduzido.
+- **Idiomas:** português, inglês, espanhol, francês e alemão.
 
-### 📂 Estrutura do Projeto
+## Abrir no computador
 
-```
-portfolio_pesquisador/
-|
-|-- index.html              # O arquivo principal do site
-|-- README.md               # Este arquivo de informações
-|-- LICENSE                 # A licença do projeto
-|
-|-- css/
-|   |-- style.css           # Folha de estilos
-|
-|-- js/
-|   |-- script.js           # Lógica para animações e navegação
-|
-|-- assets/
-|   |-- profile.jpg         # FOTO DO PERFIL (deve ser adicionada por você)
+Baixe o repositório como ZIP e extraia os arquivos, ou clone:
+
+```sh
+git clone https://github.com/ahb-bio/curriculo.git
+cd curriculo
 ```
 
-### 🚀 Como Usar
+Abra `index.html` no navegador. O site é estático: não exige instalação de dependências, etapa de compilação nem banco de dados. É necessária conexão para carregar fontes e ícones externos e abrir os links para artigos e perfis.
 
-1.  **Clone ou baixe este repositório:**
-    ```bash
-    git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
-    ```
-2.  **Adicione sua foto de perfil:**
-    * Navegue até a pasta `assets/`.
-    * Coloque sua foto nesta pasta com o nome exato: `profile.jpg`.
-3.  **Abra no navegador:**
-    * Abra o arquivo `index.html` em qualquer navegador web para visualizar o site localmente.
+## Organização e manutenção
 
-### 🛠️ Tecnologias Utilizadas
+| Arquivo ou pasta | Função |
+|---|---|
+| `index.html` e `index-*.html` | Conteúdo em português e versões traduzidas. |
+| `css/` | Layout, temas, tipografia, contraste e grafismos. |
+| `js/script.js` | Menu, tema e navegação. |
+| `js/interactive.js` | Busca e filtros das publicações, abas e barra de progresso. |
+| `js/motion.js` | Efeitos de rolagem e controle de animações. |
+| `assets/` | Retrato e ilustrações do site. |
 
-* **HTML5:** Para a estrutura e o conteúdo do site.
-* **CSS3:** Para estilização, layout (Flexbox, Grid) e animações.
-* **JavaScript (Vanilla):** Para interatividade e animações de scroll.
-* **Font Awesome:** Para os ícones de contato no rodapé.
+As métricas, publicações e demais informações curriculares ficam nos arquivos HTML. Ao atualizar o conteúdo, revise as versões traduzidas. O retrato atual é `assets/henrique-laboratorio.jpeg`.
 
-### 📄 Licença
+## Publicação
 
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+O site é servido pelo **GitHub Pages** no endereço acima. O conteúdo publicado fica na raiz do branch `main` deste repositório. Para atualizar o site, mantenha os arquivos e pastas nessa estrutura e envie as alterações ao `main`. Não é necessário criar outro site ou alterar seu endereço.
 
----
-*Este site foi desenvolvido com a assistência da IA Gemini, com base no currículo Lattes de Antonio Henrique Bezerra.*
+## Licença
+
+O código está sob a [licença MIT](LICENSE). A versão inicial do site foi desenvolvida com a assistência do Gemini, com base no currículo Lattes de Antonio Henrique Bezerra.
