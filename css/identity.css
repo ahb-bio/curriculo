@@ -1,0 +1,37 @@
+/* Scientific ornaments live beside headings, never underneath content or controls. */
+.science-head{
+  --sci-grid:#517e69;
+  --sci-signal:#866028;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) clamp(105px,16vw,210px);
+  gap:clamp(12px,3vw,35px);
+  align-items:center;
+  margin-bottom:clamp(18px,3vw,32px);
+  border-bottom:1px solid var(--light-border);
+  min-height:clamp(62px,8vw,102px);
+}
+.science-head h2{margin:0;padding-block:12px;min-width:0}
+.science-mark{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:107px;
+  overflow:visible;
+  align-self:center;
+  pointer-events:none;
+}
+.science-grid,.science-signal{transform-box:view-box;transform-origin:54% 50%}
+.science-grid{stroke:var(--sci-grid);stroke-width:1;opacity:.82}
+.science-signal{stroke:var(--sci-signal);stroke-width:1.55;stroke-linejoin:round;stroke-linecap:round}
+.science-signal circle{fill:var(--sci-signal)}
+#citations .science-head{--sci-grid:#91b8a5;--sci-signal:#f1ca84;border-color:#709285}
+body.dark-mode .science-head{--sci-grid:#90b39e;--sci-signal:#efc878}
+html.motion-live .science-grid {rotate:calc(-12deg + 24deg * var(--glyph,.5))}
+html.motion-live .science-signal {translate:0 calc((.5 - var(--glyph,.5)) * 10px);scale:calc(.90 + var(--glyph,.5) * .13)}
+@media(max-width:580px){
+  .science-head{grid-template-columns:minmax(0,1fr) clamp(58px,23vw,105px);gap:9px;min-height:60px}
+  .science-head h2{padding-block:7px}
+  .science-mark{max-height:58px}
+}
+@media(prefers-reduced-motion:reduce){html.motion-live .science-grid,html.motion-live .science-signal{translate:none;rotate:none;scale:none}}
+@media print{.science-mark{display:none!important}.science-head{display:block;min-height:0}}

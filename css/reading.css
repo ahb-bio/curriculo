@@ -1,0 +1,97 @@
+/* Ambient edges leave the entire reading column untouched. */
+main {--edge-ink:#305f4a;--edge-brass:#84632b;--edge-opacity:.19}
+body.dark-mode main {--edge-ink:#a0c3ac;--edge-brass:#d1ae6c;--edge-opacity:.20}
+main :is(#academic-formation,#citations,#publications,#projects,#activities,.profile-panel) {
+  position:relative;
+  isolation:isolate;
+  overflow:clip;
+}
+main :is(#academic-formation,#citations,#publications,#projects,#activities,.profile-panel) > .container {
+  position:relative;
+  z-index:1;
+}
+main :is(#academic-formation,#citations,#publications,#projects,#activities,.profile-panel)::before,
+main :is(#academic-formation,#citations,#publications,#projects,#activities,.profile-panel)::after {
+  content:'';
+  position:absolute;
+  inset-block:0;
+  width:clamp(17px,calc((100% - 1130px) / 2),185px);
+  z-index:0;
+  pointer-events:none;
+  opacity:var(--edge-opacity);
+  -webkit-mask-repeat:repeat-y;
+  mask-repeat:repeat-y;
+  -webkit-mask-size:clamp(104px,15vw,220px) auto;
+  mask-size:clamp(104px,15vw,220px) auto;
+}
+main :is(#academic-formation,#citations,#publications,#projects,#activities,.profile-panel)::before {
+  inset-inline-start:0;
+  background:var(--edge-ink);
+  -webkit-mask-image:url('../assets/fundo-aneis.svg');
+  mask-image:url('../assets/fundo-aneis.svg');
+  -webkit-mask-position:left 22px;
+  mask-position:left 22px;
+}
+main :is(#academic-formation,#citations,#publications,#projects,#activities,.profile-panel)::after {
+  inset-inline-end:0;
+  background:var(--edge-brass);
+  -webkit-mask-image:url('../assets/fundo-rede.svg');
+  mask-image:url('../assets/fundo-rede.svg');
+  -webkit-mask-position:right -140px;
+  mask-position:right -140px;
+}
+#citations {--edge-ink:#9ec3af;--edge-brass:#d9b777}
+#academic-formation::after,#activities::before,.profile-panel::before {display:none}
+
+#publications .publication-list {
+  display:grid;
+  gap:clamp(18px,3vw,32px);
+  margin-block:clamp(18px,2.4vw,29px) clamp(38px,5.2vw,62px);
+}
+#publications .publication-item {
+  padding:clamp(17px,3.5vw,34px) clamp(18px,4vw,46px);
+  background:var(--card-bg);
+  border:1px solid var(--light-border);
+  border-radius:12px;
+  box-shadow:none;
+}
+#publications .publication-item:hover,
+#publications .publication-item:focus-within {border-color:var(--secondary-color)}
+#publications .publication-item h4 {
+  font-size:clamp(1.21rem,2.25vw,1.66rem);
+  font-weight:400;
+  line-height:1.4;
+  max-width:63ch;
+  margin:0 0 14px;
+}
+#publications .publication-item .details {
+  font-size:.92rem;
+  line-height:1.6;
+  margin:0 0 13px;
+}
+#publications .publication-item .authors {
+  max-width:72ch;
+  line-height:1.68;
+  margin:5px 0 0;
+}
+#publications .publication-item .doi-link,
+#publications .publication-item .author-disclosure summary {min-height:44px}
+#publications .publication-item .doi-link {display:inline-flex;align-items:center}
+#publications .publication-item .author-disclosure {margin-inline-start:12px}
+#publications .publication-item .author-disclosure[open] {margin-inline-start:0}
+
+@media(max-width:650px){
+  main {--edge-opacity:.14}
+  body.dark-mode main {--edge-opacity:.16}
+  #publications .publication-item h4 {margin-bottom:10px}
+  #publications .publication-item .details {margin-bottom:8px}
+}
+@media(max-width:380px){
+  #publications .publication-item .author-disclosure {display:block;margin-inline-start:0}
+}
+@media print{
+  main :is(#academic-formation,#citations,#publications,#projects,#activities,.profile-panel)::before,
+  main :is(#academic-formation,#citations,#publications,#projects,#activities,.profile-panel)::after {display:none!important}
+  #publications .publication-list {gap:10px}
+  #publications .publication-item {padding:10px 12px;break-inside:avoid}
+}
