@@ -9,7 +9,8 @@
 <link href="css/style.css" rel="stylesheet"/>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
 <link href="css/portfolio.css" rel="stylesheet"/><link href="css/interactive.css" rel="stylesheet"/><link href="css/motion.css" rel="stylesheet"/><link href="css/identity.css" rel="stylesheet"/><link href="css/reading.css" rel="stylesheet"/></head>
-<body>
+<body class="dark-mode">
+<script>try { if (localStorage.getItem("theme") === "light") document.body.classList.remove("dark-mode"); } catch {}</script>
 <header class="main-header"><div class="reading-meter print-hide" aria-hidden="true"></div>
 <div class="container">
 <nav class="main-nav">
@@ -244,7 +245,7 @@
 <p style="margin-top: 2rem;">© 2026 Antonio Henrique Bezerra. Alle Rechte vorbehalten.</p>
 </div>
 </footer>
-<script src="js/script.js"></script>
+<script src="js/script.js?v=2"></script>
 <script src="js/interactive.js"></script>
 <script src="js/motion.js"></script>
 </body>

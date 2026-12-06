@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (theme) {theme.textContent=labels[dark?0:1];theme.setAttribute('aria-pressed',String(dark));}
     if (persist) try {localStorage.setItem('theme',dark?'dark':'light');} catch {}
   };
-  try {setTheme(localStorage.getItem('theme')==='dark');} catch {setTheme(false);}
+  try {setTheme(localStorage.getItem('theme')!=='light');} catch {setTheme(true);}
   theme?.addEventListener('click',()=>setTheme(!document.body.classList.contains('dark-mode'),true));
   menu?.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));
   settings?.addEventListener('click',()=>setSettings(settings.getAttribute('aria-expanded')!=='true'));
